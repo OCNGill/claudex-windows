@@ -1,30 +1,38 @@
 .PHONY: all build clean install install-project uninstall help test run deps
 
 # Configuration
+SRC_DIR = src
 CONFIG_DIR = $(HOME)/.config/claudex
 BIN_DIR = $(HOME)/.local/bin
+VERSION ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo "dev")
 
 # Default target
 all: build
 
 # Build the executable
 build:
-	@echo "Building claudex..."
-	@go build -o claudex
-	@echo "✓ Built: claudex"
+	@echo "Building claudex $(VERSION)..."
+	@cd $(SRC_DIR) && go build -ldflags "-X main.Version=$(VERSION)" -o ../claudex ./cmd/claudex
+	@echo "✓ Built: claudex $(VERSION)"
 
 # Install dependencies
 deps:
 	@echo "Installing dependencies..."
-	@go mod tidy
+	@cd $(SRC_DIR) && go mod tidy
 	@echo "✓ Dependencies installed"
+
+# Run tests
+test:
+	@echo "Running tests..."
+	@cd $(SRC_DIR) && go test -v ./...
+	@echo "✓ Tests complete"
 
 # Install claudex for current user
 install: build
 	@echo "Installing claudex..."
 	@mkdir -p $(CONFIG_DIR) $(BIN_DIR)
-	@cp -r profiles $(CONFIG_DIR)/
-	@cp -r .claude/hooks $(CONFIG_DIR)/
+	@cp -r $(SRC_DIR)/profiles $(CONFIG_DIR)/
+	@cp -r $(SRC_DIR)/.claude/hooks $(CONFIG_DIR)/
 	@ln -sf $(CURDIR)/claudex $(BIN_DIR)/claudex
 	@echo "✓ Installed to $(CONFIG_DIR)"
 	@echo "✓ Binary linked at $(BIN_DIR)/claudex"
