@@ -1,10 +1,34 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/OCNGill/Gillsystems-AMD-Radeon-llama-cpp-Update-AI-Stack/main/Gillsystems_logo_stuff/Gill%20Systems%20Logo.png" alt="Gill Systems Logo" width="420">
+
 # Claudex
 
-The Claude Experience you wish you had.
+**The Claude Experience you wish you had.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#prerequisites)
+[![Go Version](https://img.shields.io/badge/Go-1.21%2B-00ADD8?logo=go&logoColor=white)](https://go.dev/dl/)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Pro%2FMax%2FTeam%20required-e8913a.svg)](https://docs.anthropic.com/claude-code)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-009cde?logo=paypal&logoColor=white)](https://paypal.me/gillsystems)
+
+</div>
 
 > **Important: Claude Pro/Max/Team subscription required**
 >
 > Claudex requires [Claude Code](https://docs.anthropic.com/claude-code), which is only available with a Claude Pro, Max, or Team subscription. The free Claude tier does not include Claude Code access.
+
+## 📑 Table of Contents
+
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Agent Profiles](#agent-profiles)
+- [Configuration](#configuration)
+- [License](#license)
+- [Credits](#credits)
+- [Support / Donate](#-support--donate)
 
 ## Features
 
@@ -286,3 +310,7 @@ If you find this project helpful, you can support ongoing work — thank you!
 	<a href="https://paypal.me/gillsystems"><img src="paypal_icon.png" alt="PayPal" width="32" style="vertical-align:middle;"></a>
 	<a href="https://venmo.com/Stephen-Gill-007"><img src="venmo_icon.png" alt="Venmo" width="32" style="vertical-align:middle;"></a>
 </p>
+
+---
+
+<p align="center"><sub>A <strong>Gillsystems</strong> project · <a href="https://github.com/OCNGill/claudex-windows">OCNGill/claudex-windows</a></sub></p>
