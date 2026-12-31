@@ -55,7 +55,7 @@ Feature suggestions are welcome! Please:
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/claudex-windows.git
+git clone https://github.com/OCNGill/claudex-windows.git
 cd claudex-windows
 
 # Install dependencies

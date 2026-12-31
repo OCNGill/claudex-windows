@@ -2,6 +2,9 @@
 	"folders": [
 		{
 			"path": "."
+		},
+		{
+			"path": "../7D_Agile_SWEET_Team/7D_Agile_System"
 		}
 	],
 	"settings": {}
